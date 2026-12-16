@@ -1,0 +1,61 @@
+{
+  "amigos": [
+    {
+      "cadencia_dias": 14,
+      "cidade": "Lisboa",
+      "email": "marina@exemplo.com",
+      "fuso_offset_horas": 0,
+      "nome": "Marina",
+      "ritual": "chamada de vídeo no domingo",
+      "telefone": "+351 912 000 111",
+      "ultimo_contato": "2026-11-28"
+    },
+    {
+      "cadencia_dias": 21,
+      "cidade": "Tóquio",
+      "fuso_offset_horas": 9,
+      "nome": "Kenji",
+      "ritual": "troca de fotos da semana",
+      "ultimo_contato": "2026-12-10"
+    },
+    {
+      "cadencia_dias": 7,
+      "cidade": "Buenos Aires",
+      "fuso_offset_horas": -3,
+      "nome": "Sofia",
+      "ritual": "áudio longo de quarta",
+      "ultimo_contato": "2026-12-15"
+    },
+    {
+      "cadencia_dias": 30,
+      "cidade": "Toronto",
+      "fuso_offset_horas": -5,
+      "nome": "Lucas",
+      "ritual": "jogo online e conversa",
+      "telefone": "+1 416 555 0142",
+      "ultimo_contato": "2026-10-30"
+    },
+    {
+      "cadencia_dias": 45,
+      "cidade": "Mumbai",
+      "fuso_offset_horas": 5.5,
+      "nome": "Priya",
+      "ritual": "carta digital com novidades",
+      "ultimo_contato": "2026-09-01"
+    },
+    {
+      "cadencia_dias": 14,
+      "cidade": "Cidade do México",
+      "fuso_offset_horas": -6,
+      "nome": "Tomás",
+      "ritual": "ligação de fim de tarde",
+      "ultimo_contato": "2026-12-02"
+    }
+  ],
+  "eu": {
+    "cidade": "São Paulo",
+    "fuso_offset_horas": -3,
+    "nome": "Você"
+  },
+  "referencia": "2026-12-16T18:00:00"
+}
