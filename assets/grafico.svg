@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-label="Dias sem contato versus cadência dos amigos da demo">
+<rect width="960" height="500" fill="#04102e"/>
+<rect x="14" y="14" width="932" height="472" rx="22" fill="#071a44" stroke="#1d4ed8" stroke-width="2"/>
+<text x="480" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#eaf2ff">ARA 222 — Amizades à Distância</text>
+<text x="480" y="78" text-anchor="middle" font-family="monospace" font-size="13" fill="#9db9e8">dias sem contato (barra) × cadência desejada (marca) · referência 2026-12-16T18:00:00 em São Paulo · placar 81/100</text>
+<text x="196" y="121" text-anchor="end" font-family="monospace" font-size="14" fill="#eaf2ff">Priya · Mumbai</text>
+<rect x="210" y="105" width="590" height="22" rx="11" fill="#0b2a66"/>
+<rect x="210" y="105" width="590" height="22" rx="11" fill="#fb7185"/>
+<line x1="460" y1="100" x2="460" y2="132" stroke="#eaf2ff" stroke-width="3"/>
+<text x="812" y="121" font-family="monospace" font-size="13" fill="#9db9e8">106d / 45d · muito atrasado</text>
+<text x="196" y="177" text-anchor="end" font-family="monospace" font-size="14" fill="#eaf2ff">Lucas · Toronto</text>
+<rect x="210" y="161" width="590" height="22" rx="11" fill="#0b2a66"/>
+<rect x="210" y="161" width="262" height="22" rx="11" fill="#f59e0b"/>
+<line x1="377" y1="156" x2="377" y2="188" stroke="#eaf2ff" stroke-width="3"/>
+<text x="812" y="177" font-family="monospace" font-size="13" fill="#9db9e8">47d / 30d · atrasado</text>
+<text x="196" y="233" text-anchor="end" font-family="monospace" font-size="14" fill="#eaf2ff">Marina · Lisboa</text>
+<rect x="210" y="217" width="590" height="22" rx="11" fill="#0b2a66"/>
+<rect x="210" y="217" width="100" height="22" rx="11" fill="#f59e0b"/>
+<line x1="288" y1="212" x2="288" y2="244" stroke="#eaf2ff" stroke-width="3"/>
+<text x="812" y="233" font-family="monospace" font-size="13" fill="#9db9e8">18d / 14d · atrasado</text>
+<text x="196" y="289" text-anchor="end" font-family="monospace" font-size="14" fill="#eaf2ff">Tomás · Cidade do México</text>
+<rect x="210" y="273" width="590" height="22" rx="11" fill="#0b2a66"/>
+<rect x="210" y="273" width="78" height="22" rx="11" fill="#a78bfa"/>
+<line x1="288" y1="268" x2="288" y2="300" stroke="#eaf2ff" stroke-width="3"/>
+<text x="812" y="289" font-family="monospace" font-size="13" fill="#9db9e8">14d / 14d · vence hoje</text>
+<text x="196" y="345" text-anchor="end" font-family="monospace" font-size="14" fill="#eaf2ff">Kenji · Tóquio</text>
+<rect x="210" y="329" width="590" height="22" rx="11" fill="#0b2a66"/>
+<rect x="210" y="329" width="33" height="22" rx="11" fill="#38bdf8"/>
+<line x1="327" y1="324" x2="327" y2="356" stroke="#eaf2ff" stroke-width="3"/>
+<text x="812" y="345" font-family="monospace" font-size="13" fill="#9db9e8">6d / 21d · em dia</text>
+<text x="196" y="401" text-anchor="end" font-family="monospace" font-size="14" fill="#eaf2ff">Sofia · Buenos Aires</text>
+<rect x="210" y="385" width="590" height="22" rx="11" fill="#0b2a66"/>
+<rect x="210" y="385" width="6" height="22" rx="11" fill="#38bdf8"/>
+<line x1="249" y1="380" x2="249" y2="412" stroke="#eaf2ff" stroke-width="3"/>
+<text x="812" y="401" font-family="monospace" font-size="13" fill="#9db9e8">1d / 7d · em dia</text>
+<text x="480" y="466" text-anchor="middle" font-family="monospace" font-size="12" fill="#7ea6e0">barra além da marca = ritual atrasado · janela social 9h–21h dos dois lados</text>
+</svg>

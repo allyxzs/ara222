@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Dois relógios em fusos diferentes ligados por um arco de luz azul">
+  <rect width="160" height="160" rx="34" fill="#04102e"/>
+  <path d="M42 46 Q80 8 118 46" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/>
+  <circle cx="52" cy="92" r="38" fill="#071a44" stroke="#38bdf8" stroke-width="4"/>
+  <circle cx="112" cy="92" r="30" fill="#071a44" stroke="#7dd3fc" stroke-width="4"/>
+  <g stroke="#9db9e8" stroke-width="3" stroke-linecap="round">
+    <line x1="52" y1="60" x2="52" y2="66"/><line x1="52" y1="118" x2="52" y2="124"/>
+    <line x1="20" y1="92" x2="26" y2="92"/><line x1="78" y1="92" x2="84" y2="92"/>
+  </g>
+  <line x1="52" y1="92" x2="52" y2="70" stroke="#eaf2ff" stroke-width="5" stroke-linecap="round"/>
+  <line x1="52" y1="92" x2="70" y2="92" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="112" y1="92" x2="112" y2="74" stroke="#eaf2ff" stroke-width="4" stroke-linecap="round" transform="rotate(210 112 92)"/>
+  <line x1="112" y1="92" x2="112" y2="68" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" transform="rotate(90 112 92)"/>
+  <circle cx="52" cy="92" r="5" fill="#38bdf8"/>
+  <circle cx="112" cy="92" r="4" fill="#38bdf8"/>
+  <circle cx="80" cy="24" r="4" fill="#7dd3fc"/>
+</svg>
